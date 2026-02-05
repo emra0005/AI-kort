@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0" /> -->
+    <title>Document</title>
+    <script type="text/javascript" src="interactiveSvgStart.js"></script>
+  </head>
+  <style>
+    #kunstnerinfo {
+      width: 30vw;
+      min-width: 400px;
+      font-size: 1.5rem;
+      opacity: 0;
+      transform: translate(-20px);
+      animation: draw 0.5s 0s ease-out forwards;
+      background-color: beige;
+    }
+
+    circle:hover {
+      cursor: pointer;
+      fill: rgb(240, 16, 202);
+    }
+
+    @keyframes draw {
+      to {
+        opacity: 1;
+        transform: translateY(0px);
+      }
+    }
+
+    img {
+      max-width: 100%;
+    }
+    ::backdrop {
+      backdrop-filter: blur(5px);
+    }
+  </style>
+
+  <body>
+    <section>
+      <h1>Sjælland</h1>
+      <h2>
+        Velkommen til den smukkeste del af Danmark. Klik på en prik for at lære
+        mere om mig.
+      </h2>
+
+      <div id="map"></div>
+
+      <article id="kunstnerinfo" popover>
+        <p id="tekst"></p>
+      </article>
+    </section>
+  </body>
+</html>
